@@ -1,0 +1,12 @@
+streamlit
+langchain-classic
+langchain-chroma
+langchain-community
+langchain-core
+langchain-groq
+langchain-huggingface
+langchain-text-splitters
+python-dotenv
+pypdf
+chromadb
+sentence-transformers>=3.0,<4.0
