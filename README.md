@@ -40,7 +40,7 @@ User Question
 1. **Clone the repository**
 
    ```bash
-   git clone <repository-url>
+   git clone https://github.com/sothulthorn/RAG-Q-A-Conversation.git
    cd RAG-Q&A-Conversation
    ```
 
